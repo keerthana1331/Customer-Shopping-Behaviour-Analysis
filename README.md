@@ -1,6 +1,5 @@
 # Customer-Shopping-Behaviour-Analysis
 Customer Shopping Behaviour Analysis Dashboard Using Excel and Power BI
-# Customer Shopping Behaviour Analysis
 
 ## Project Overview
 This project focuses on analyzing customer shopping behaviour using Microsoft Excel and Power BI. The dataset was first cleaned and prepared in Excel, and then an interactive dashboard was developed in Power BI to identify customer purchasing patterns and business insights.
